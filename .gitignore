@@ -1,0 +1,23 @@
+# Heavy local reference media & extracted frames (never push to GitHub)
+local_media/
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.wav
+*.flac
+*.mp3
+local_extracted/
+**/frames_raw/
+**/frames_hud/
+**/contact_sheets/
+**/micro_strips/
+**/audio_stems/
+**/telemetry_plots/
+
+# Python / OS / Editor
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+Thumbs.db

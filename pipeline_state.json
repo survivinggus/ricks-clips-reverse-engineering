@@ -1,0 +1,1958 @@
+{
+  "project": "ricks-clips-reverse-engineering",
+  "active_stage": "STAGE_1_ANALYSIS",
+  "hardware_profile": "RTX_3050_4GB_VRAM_LAPTOP",
+  "corpus_video_count": 17,
+  "videos": [
+    "video_01",
+    "video_02",
+    "video_03",
+    "video_04",
+    "video_05",
+    "video_06",
+    "video_07",
+    "video_08",
+    "video_09",
+    "video_10",
+    "video_11",
+    "video_12",
+    "video_13",
+    "video_14",
+    "video_15",
+    "video_16",
+    "video_17"
+  ],
+  "ingestion_complete": true,
+  "stage_1_analysis": {
+    "completed_count": 0,
+    "total_jobs": 84,
+    "next_job": "01",
+    "jobs": {
+      "01": {
+        "pillar": "01",
+        "title": "Technical Container, 9:16 Resolution, Native FPS & Total Frame Count Audit",
+        "output_dir": "analysis/pillar_01/job_01_technical_container_9_16_resolution",
+        "dependencies": [],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "02": {
+        "pillar": "01",
+        "title": "Frame-Exact Cut, Scene & Single-Take Beat Ledger",
+        "output_dir": "analysis/pillar_01/job_02_frame_exact_cut_scene_single",
+        "dependencies": [
+          "01"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "03": {
+        "pillar": "01",
+        "title": "Master Entity Registry (Characters, Crowds, Hero Props, Vehicles & Locations)",
+        "output_dir": "analysis/pillar_01/job_03_master_entity_registry_characters_crowds",
+        "dependencies": [
+          "01",
+          "02"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "04": {
+        "pillar": "01",
+        "title": "Verbatim Frame-Aligned Script, Narrator vs. Quoted Character Lines & Pause Map",
+        "output_dir": "analysis/pillar_01/job_04_verbatim_frame_aligned_script_narrator",
+        "dependencies": [
+          "01",
+          "02"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "05": {
+        "pillar": "01",
+        "title": "Master Audio Stem Matrix & Layer Density Timeline",
+        "output_dir": "analysis/pillar_01/job_05_master_audio_stem_matrix_layer",
+        "dependencies": [
+          "01",
+          "04"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "06": {
+        "pillar": "02",
+        "title": "3D Production Pipeline & Hybrid Layer Architecture",
+        "output_dir": "analysis/pillar_02/job_06_3d_production_pipeline_hybrid_layer",
+        "dependencies": [
+          "02",
+          "03"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "07": {
+        "pillar": "02",
+        "title": "Architectural Environments, Terrain & Era/Genre Shorthand",
+        "output_dir": "analysis/pillar_02/job_07_architectural_environments_terrain_era_genre",
+        "dependencies": [
+          "03",
+          "06"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "08": {
+        "pillar": "02",
+        "title": "Hero Props, Interactive Mechanisms & Storytelling Objects",
+        "output_dir": "analysis/pillar_02/job_08_hero_props_interactive_mechanisms_storytelling",
+        "dependencies": [
+          "03",
+          "06"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "09": {
+        "pillar": "02",
+        "title": "Micro-Detail Set Dressing, Architectural Wear & Surface Grime",
+        "output_dir": "analysis/pillar_02/job_09_micro_detail_set_dressing_architectural",
+        "dependencies": [
+          "07",
+          "08"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "10": {
+        "pillar": "02",
+        "title": "Diegetic Visual Gags, Background Signage & Micro-Text Easter Eggs",
+        "output_dir": "analysis/pillar_02/job_10_diegetic_visual_gags_background_signage",
+        "dependencies": [
+          "03",
+          "07"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "11": {
+        "pillar": "02",
+        "title": "Background Crowd, NPC Population & World-Life Staging",
+        "output_dir": "analysis/pillar_02/job_11_background_crowd_npc_population_world",
+        "dependencies": [
+          "03",
+          "07"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "12": {
+        "pillar": "03",
+        "title": "Character Geometry, Proportions & Archetype Silhouette Variations",
+        "output_dir": "analysis/pillar_03/job_12_character_geometry_proportions_archetype_silhouette",
+        "dependencies": [
+          "03",
+          "06"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "13": {
+        "pillar": "03",
+        "title": "Character Costume, 3D Accessories, Hairpieces & Held Props",
+        "output_dir": "analysis/pillar_03/job_13_character_costume_3d_accessories_hairpieces",
+        "dependencies": [
+          "12"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "14": {
+        "pillar": "03",
+        "title": "On-Model & Wardrobe Continuity Audit Across Shots & Scenes",
+        "output_dir": "analysis/pillar_03/job_14_on_model_wardrobe_continuity_audit",
+        "dependencies": [
+          "02",
+          "12",
+          "13"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "15": {
+        "pillar": "04",
+        "title": "3-Tier Tonal Shading Model (Highlights, Base Albedo & Hue-Shifted Shadows)",
+        "output_dir": "analysis/pillar_04/job_15_3_tier_tonal_shading_model",
+        "dependencies": [
+          "06",
+          "12"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "16": {
+        "pillar": "04",
+        "title": "Full-Asset Material Gloss, Roughness Contrast & Clearcoat Specularity",
+        "output_dir": "analysis/pillar_04/job_16_full_asset_material_gloss_roughness",
+        "dependencies": [
+          "15"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "17": {
+        "pillar": "04",
+        "title": "Surface Reflections & Environmental Specular Bounce",
+        "output_dir": "analysis/pillar_04/job_17_surface_reflections_environmental_specular_bounce",
+        "dependencies": [
+          "16"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "18": {
+        "pillar": "04",
+        "title": "Toon Outline Thickness, Line-Color Hierarchy & Edge Treatment",
+        "output_dir": "analysis/pillar_04/job_18_toon_outline_thickness_line_color",
+        "dependencies": [
+          "06",
+          "12"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "19": {
+        "pillar": "04",
+        "title": "Specialty Shaders: Refractive Glass, Stylized Water/Liquids & Metallic/Thermal Surfaces",
+        "output_dir": "analysis/pillar_04/job_19_specialty_shaders_refractive_glass_stylized",
+        "dependencies": [
+          "16",
+          "17"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "20": {
+        "pillar": "04",
+        "title": "Scene-by-Scene Dominant, Secondary & Accent Color Palettes (Hex/HSL)",
+        "output_dir": "analysis/pillar_04/job_20_scene_by_scene_dominant_secondary",
+        "dependencies": [
+          "02",
+          "15"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "21": {
+        "pillar": "04",
+        "title": "Chromatic Saturation Separation (Foreground Subject Pop vs. Background Control)",
+        "output_dir": "analysis/pillar_04/job_21_chromatic_saturation_separation_foreground_subject",
+        "dependencies": [
+          "18",
+          "20"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "22": {
+        "pillar": "05",
+        "title": "Key Light 3D Direction, Sun Elevation & Shadow Edge Falloff",
+        "output_dir": "analysis/pillar_05/job_22_key_light_3d_direction_sun",
+        "dependencies": [
+          "02",
+          "15"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "23": {
+        "pillar": "05",
+        "title": "Rim Light, Backlight & Silhouette Separation",
+        "output_dir": "analysis/pillar_05/job_23_rim_light_backlight_silhouette_separation",
+        "dependencies": [
+          "21",
+          "22"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "24": {
+        "pillar": "05",
+        "title": "Window Gobos, Projected Light Patterns & Volumetric Sunbeams",
+        "output_dir": "analysis/pillar_05/job_24_window_gobos_projected_light_patterns",
+        "dependencies": [
+          "22"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "25": {
+        "pillar": "05",
+        "title": "Warm-vs-Cool Practical Light Contrast & Glowing Emissives",
+        "output_dir": "analysis/pillar_05/job_25_warm_vs_cool_practical_light",
+        "dependencies": [
+          "20",
+          "22"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "26": {
+        "pillar": "05",
+        "title": "Contact Ambient Occlusion (AO) & Grounded Cast Shadow Physics",
+        "output_dir": "analysis/pillar_05/job_26_contact_ambient_occlusion_ao_grounded",
+        "dependencies": [
+          "16",
+          "22"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "27": {
+        "pillar": "05",
+        "title": "Story-Driven Lighting & Time-of-Day Color Mood Arcs",
+        "output_dir": "analysis/pillar_05/job_27_story_driven_lighting_time_of",
+        "dependencies": [
+          "02",
+          "20",
+          "25"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "28": {
+        "pillar": "06",
+        "title": "9:16 Vertical Framing, Shot Scale & Extreme Macro-to-Aerial Scale Contrasts",
+        "output_dir": "analysis/pillar_06/job_28_9_16_vertical_framing_shot",
+        "dependencies": [
+          "02"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "29": {
+        "pillar": "06",
+        "title": "Camera Elevation, Pitch Angle & Horizon Roll (Dutch Tilt)",
+        "output_dir": "analysis/pillar_06/job_29_camera_elevation_pitch_angle_horizon",
+        "dependencies": [
+          "02",
+          "28"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "30": {
+        "pillar": "06",
+        "title": "Raw 6-DOF Camera Rig Motion & Easing Curves",
+        "output_dir": "analysis/pillar_06/job_30_raw_6_dof_camera_rig",
+        "dependencies": [
+          "02",
+          "28",
+          "29"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "31": {
+        "pillar": "06",
+        "title": "Single-Take Continuity & Multi-Beat Shot Architecture",
+        "output_dir": "analysis/pillar_06/job_31_single_take_continuity_multi_beat",
+        "dependencies": [
+          "02",
+          "30"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "32": {
+        "pillar": "06",
+        "title": "Cutless Subject-to-Subject & Object-to-Character Camera Shifts",
+        "output_dir": "analysis/pillar_06/job_32_cutless_subject_to_subject_object",
+        "dependencies": [
+          "03",
+          "30",
+          "31"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "33": {
+        "pillar": "06",
+        "title": "Cutless Place-to-Place Spatial Camera Transitions",
+        "output_dir": "analysis/pillar_06/job_33_cutless_place_to_place_spatial",
+        "dependencies": [
+          "03",
+          "30",
+          "31"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "34": {
+        "pillar": "06",
+        "title": "Character-Tethered Close Follow Choreography",
+        "output_dir": "analysis/pillar_06/job_34_character_tethered_close_follow_choreography",
+        "dependencies": [
+          "03",
+          "30"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "35": {
+        "pillar": "06",
+        "title": "Diegetic Optical Framing & Unconventional POV Devices",
+        "output_dir": "analysis/pillar_06/job_35_diegetic_optical_framing_unconventional_pov",
+        "dependencies": [
+          "08",
+          "28"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "36": {
+        "pillar": "06",
+        "title": "Focal Length Perspective Compression, Shallow DOF & Radial Speed Blur",
+        "output_dir": "analysis/pillar_06/job_36_focal_length_perspective_compression_shallow",
+        "dependencies": [
+          "28",
+          "30"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "37": {
+        "pillar": "06",
+        "title": "3D Scene Blocking, Top-Down Floorplan & Sightline Geography",
+        "output_dir": "analysis/pillar_06/job_37_3d_scene_blocking_top_down",
+        "dependencies": [
+          "03",
+          "07",
+          "31"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "38": {
+        "pillar": "06",
+        "title": "Spatial Continuity, 180-Degree Axis & Cross-Cut Eye-Tracking Saccades",
+        "output_dir": "analysis/pillar_06/job_38_spatial_continuity_180_degree_axis",
+        "dependencies": [
+          "02",
+          "28",
+          "37"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "39": {
+        "pillar": "07",
+        "title": "Animation Timing Cadence, Pose-to-Pose Snappiness & Held Beats",
+        "output_dir": "analysis/pillar_07/job_39_animation_timing_cadence_pose_to",
+        "dependencies": [
+          "02",
+          "12"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "40": {
+        "pillar": "07",
+        "title": "Spacing Curves, Motion Arcs, Anticipation & Overshoot/Settle",
+        "output_dir": "analysis/pillar_07/job_40_spacing_curves_motion_arcs_anticipation",
+        "dependencies": [
+          "39"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "41": {
+        "pillar": "07",
+        "title": "Squash, Stretch, Stick-Limb Deformation & Hit-Stop Freeze Timing",
+        "output_dir": "analysis/pillar_07/job_41_squash_stretch_stick_limb_deformation",
+        "dependencies": [
+          "12",
+          "39",
+          "40"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "42": {
+        "pillar": "07",
+        "title": "Grounding, Foot-Planting, Prop Grip & Vehicle/Prop Rig Kinematics",
+        "output_dir": "analysis/pillar_07/job_42_grounding_foot_planting_prop_grip",
+        "dependencies": [
+          "08",
+          "12",
+          "26"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "43": {
+        "pillar": "07",
+        "title": "Physical Collisions, Impacts & Debris/Destruction Physics",
+        "output_dir": "analysis/pillar_07/job_43_physical_collisions_impacts_debris_destruction",
+        "dependencies": [
+          "39",
+          "41"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "44": {
+        "pillar": "07",
+        "title": "2D-in-3D Cartoon & Anime Expressive VFX Overlays",
+        "output_dir": "analysis/pillar_07/job_44_2d_in_3d_cartoon_anime",
+        "dependencies": [
+          "06",
+          "43"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "45": {
+        "pillar": "07",
+        "title": "Weather, Fluid & Environmental Particle Simulations",
+        "output_dir": "analysis/pillar_07/job_45_weather_fluid_environmental_particle_simulations",
+        "dependencies": [
+          "19",
+          "27"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "46": {
+        "pillar": "08",
+        "title": "2D Face-Swap Expression Library & Micro-Expression Timing",
+        "output_dir": "analysis/pillar_08/job_46_2d_face_swap_expression_library",
+        "dependencies": [
+          "03",
+          "12",
+          "39"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "47": {
+        "pillar": "08",
+        "title": "Gaze Direction, Eye-Dart Saccades & Synchronized Group Attention Shifts",
+        "output_dir": "analysis/pillar_08/job_47_gaze_direction_eye_dart_saccades",
+        "dependencies": [
+          "11",
+          "46"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "48": {
+        "pillar": "08",
+        "title": "Dialogue Staging, Quoted-Line Lip-Sync Timing & Reaction Holds",
+        "output_dir": "analysis/pillar_08/job_48_dialogue_staging_quoted_line_lip",
+        "dependencies": [
+          "04",
+          "46"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "49": {
+        "pillar": "08",
+        "title": "Pose Silhouettes, Line of Action & Theatrical Exaggeration",
+        "output_dir": "analysis/pillar_08/job_49_pose_silhouettes_line_of_action",
+        "dependencies": [
+          "12",
+          "39"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "50": {
+        "pillar": "08",
+        "title": "Torso Posture, Shoulder Tension & Center-of-Gravity Weight Shifts",
+        "output_dir": "analysis/pillar_08/job_50_torso_posture_shoulder_tension_center",
+        "dependencies": [
+          "12",
+          "49"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "51": {
+        "pillar": "08",
+        "title": "Hand Kinesics, Tool Handling & Comic Slapstick Timing",
+        "output_dir": "analysis/pillar_08/job_51_hand_kinesics_tool_handling_comic",
+        "dependencies": [
+          "08",
+          "42",
+          "49"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "52": {
+        "pillar": "08",
+        "title": "Behavioral Subtext, Pre-Reaction Micro-Beats & Inter-Character Power Dynamics",
+        "output_dir": "analysis/pillar_08/job_52_behavioral_subtext_pre_reaction_micro",
+        "dependencies": [
+          "46",
+          "47",
+          "50"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "53": {
+        "pillar": "09",
+        "title": "0–3s In-Media-Res Hook Anatomy & First-Frame Visual Promise",
+        "output_dir": "analysis/pillar_09/job_53_0_3s_in_media_res",
+        "dependencies": [
+          "02",
+          "04",
+          "28"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "54": {
+        "pillar": "09",
+        "title": "Dual Narrative Engines: 4-Act 'You See...' Mechanism Reveal & Speculative Twist Fable",
+        "output_dir": "analysis/pillar_09/job_54_dual_narrative_engines_4_act",
+        "dependencies": [
+          "02",
+          "04"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "55": {
+        "pillar": "09",
+        "title": "Cutaway Physics Analogies, Cross-Sections & Floating 3D Mechanism Explainers",
+        "output_dir": "analysis/pillar_09/job_55_cutaway_physics_analogies_cross_sections",
+        "dependencies": [
+          "02",
+          "08",
+          "54"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "56": {
+        "pillar": "09",
+        "title": "Literalized Visual Metaphors, Surreal Sight Gags & Emissive/Color-Shift Emphasis",
+        "output_dir": "analysis/pillar_09/job_56_literalized_visual_metaphors_surreal_sight",
+        "dependencies": [
+          "10",
+          "19",
+          "44"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "57": {
+        "pillar": "09",
+        "title": "Time-Passage Visual Montages & Chronology Props",
+        "output_dir": "analysis/pillar_09/job_57_time_passage_visual_montages_chronology",
+        "dependencies": [
+          "08",
+          "27",
+          "54"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "58": {
+        "pillar": "09",
+        "title": "Visual Rhetoric, Visual-Verbal Counterpoint & Comic Undercutting",
+        "output_dir": "analysis/pillar_09/job_58_visual_rhetoric_visual_verbal_counterpoint",
+        "dependencies": [
+          "04",
+          "10",
+          "54"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "59": {
+        "pillar": "09",
+        "title": "Macro Pacing Arc, Shot-Length Rhythm & Pattern-Interrupt Cadence",
+        "output_dir": "analysis/pillar_09/job_59_macro_pacing_arc_shot_length",
+        "dependencies": [
+          "02",
+          "31",
+          "32"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "60": {
+        "pillar": "09",
+        "title": "Audience Emotional Valence & Suspense-to-Comedy Whiplash Curve",
+        "output_dir": "analysis/pillar_09/job_60_audience_emotional_valence_suspense_to",
+        "dependencies": [
+          "04",
+          "27",
+          "54"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "61": {
+        "pillar": "09",
+        "title": "Climax-to-Payoff Button Ending Architecture (Zero Loop-Back)",
+        "output_dir": "analysis/pillar_09/job_61_climax_to_payoff_button_ending",
+        "dependencies": [
+          "02",
+          "04",
+          "54"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "62": {
+        "pillar": "09",
+        "title": "Mobile Readability, Cognitive Load & YouTube Shorts Safe-Zone/HUD Audit",
+        "output_dir": "analysis/pillar_09/job_62_mobile_readability_cognitive_load_youtube",
+        "dependencies": [
+          "28",
+          "53"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "63": {
+        "pillar": "10",
+        "title": "Compositional Grid Geometry, Depth Layers & Figure-Ground Separation",
+        "output_dir": "analysis/pillar_10/job_63_compositional_grid_geometry_depth_layers",
+        "dependencies": [
+          "28",
+          "37",
+          "62"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "64": {
+        "pillar": "10",
+        "title": "Hard-Cut vs. Dissolve vs. Single-Take Landing Rules & Beat Alignment",
+        "output_dir": "analysis/pillar_10/job_64_hard_cut_vs_dissolve_vs",
+        "dependencies": [
+          "02",
+          "04",
+          "31",
+          "32",
+          "33"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "65": {
+        "pillar": "10",
+        "title": "Visual Blending of Cross-Dissolves, Double-Exposures & Match-Cut Portals",
+        "output_dir": "analysis/pillar_10/job_65_visual_blending_of_cross_dissolves",
+        "dependencies": [
+          "02",
+          "64"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "66": {
+        "pillar": "10",
+        "title": "Word-by-Word Caption Typography, Stroke Styling & Pop Animation Curve",
+        "output_dir": "analysis/pillar_10/job_66_word_by_word_caption_typography",
+        "dependencies": [
+          "04",
+          "62"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "67": {
+        "pillar": "10",
+        "title": "Diegetic UI, Printed Media & Information Graphics",
+        "output_dir": "analysis/pillar_10/job_67_diegetic_ui_printed_media_information",
+        "dependencies": [
+          "08",
+          "10",
+          "35"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "68": {
+        "pillar": "10",
+        "title": "Compositing Polish, Glow/Bloom Passes, Vignettes & Camera Shake Integration",
+        "output_dir": "analysis/pillar_10/job_68_compositing_polish_glow_bloom_passes",
+        "dependencies": [
+          "25",
+          "43",
+          "44"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "69": {
+        "pillar": "10",
+        "title": "Asset Reuse, Modular Kits & Studio Production Efficiency Audit",
+        "output_dir": "analysis/pillar_10/job_69_asset_reuse_modular_kits_studio",
+        "dependencies": [
+          "03",
+          "11",
+          "12",
+          "13"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "70": {
+        "pillar": "11",
+        "title": "Voiceover Delivery Cadence, Pitch Acting (Narrator vs. Character Quotes) & Breath Editing",
+        "output_dir": "analysis/pillar_11/job_70_voiceover_delivery_cadence_pitch_acting",
+        "dependencies": [
+          "04"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "71": {
+        "pillar": "11",
+        "title": "Vocal DSP Chain (EQ Presence, Broadcast Compression & Clarity)",
+        "output_dir": "analysis/pillar_11/job_71_vocal_dsp_chain_eq_presence",
+        "dependencies": [
+          "70"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "72": {
+        "pillar": "11",
+        "title": "Diegetic Foley & Physical Material Sound Layering",
+        "output_dir": "analysis/pillar_11/job_72_diegetic_foley_physical_material_sound",
+        "dependencies": [
+          "05",
+          "42"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "73": {
+        "pillar": "11",
+        "title": "Hard SFX, Comic Punctuation, Whooshes, Risers & Sub-Bass Impacts",
+        "output_dir": "analysis/pillar_11/job_73_hard_sfx_comic_punctuation_whooshes",
+        "dependencies": [
+          "05",
+          "43",
+          "44"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "74": {
+        "pillar": "11",
+        "title": "Environmental Ambience & Weather Acoustic Beds",
+        "output_dir": "analysis/pillar_11/job_74_environmental_ambience_weather_acoustic_beds",
+        "dependencies": [
+          "05",
+          "07",
+          "45"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "75": {
+        "pillar": "11",
+        "title": "Dynamic Multi-Cue Music Scoring & Genre-to-Beat Shifts",
+        "output_dir": "analysis/pillar_11/job_75_dynamic_multi_cue_music_scoring",
+        "dependencies": [
+          "05",
+          "27",
+          "54"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "76": {
+        "pillar": "11",
+        "title": "Musical Tempo (BPM), Beat Grid & Arrangement Escalation",
+        "output_dir": "analysis/pillar_11/job_76_musical_tempo_bpm_beat_grid",
+        "dependencies": [
+          "75"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "77": {
+        "pillar": "11",
+        "title": "Macro Loudness Contour (LUFS), Pre-Payoff Dips & Vocal-Triggered Ducking",
+        "output_dir": "analysis/pillar_11/job_77_macro_loudness_contour_lufs_pre",
+        "dependencies": [
+          "05",
+          "71",
+          "75"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "78": {
+        "pillar": "11",
+        "title": "Stereo Panning, Motion-Tracked SFX & Acoustic Depth Layering",
+        "output_dir": "analysis/pillar_11/job_78_stereo_panning_motion_tracked_sfx",
+        "dependencies": [
+          "72",
+          "73",
+          "74"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "79": {
+        "pillar": "12",
+        "title": "Frame-Accurate Audio-Visual Sync, Beat-Locks & J/L Cut Offsets",
+        "output_dir": "analysis/pillar_12/job_79_frame_accurate_audio_visual_sync",
+        "dependencies": [
+          "02",
+          "04",
+          "64",
+          "73",
+          "75"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "80": {
+        "pillar": "12",
+        "title": "Impact Cinematography & Acoustic Coupling",
+        "output_dir": "analysis/pillar_12/job_80_impact_cinematography_acoustic_coupling",
+        "dependencies": [
+          "41",
+          "43",
+          "44",
+          "68",
+          "73"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "81": {
+        "pillar": "12",
+        "title": "Cross-Job QA, Schema Validation & Frame-Integrity Reconciliation",
+        "output_dir": "analysis/pillar_12/job_81_cross_job_qa_schema_validation",
+        "dependencies": [
+          "01",
+          "02",
+          "03",
+          "04",
+          "05",
+          "06",
+          "07",
+          "08",
+          "09",
+          "10",
+          "11",
+          "12",
+          "13",
+          "14",
+          "15",
+          "16",
+          "17",
+          "18",
+          "19",
+          "20",
+          "21",
+          "22",
+          "23",
+          "24",
+          "25",
+          "26",
+          "27",
+          "28",
+          "29",
+          "30",
+          "31",
+          "32",
+          "33",
+          "34",
+          "35",
+          "36",
+          "37",
+          "38",
+          "39",
+          "40",
+          "41",
+          "42",
+          "43",
+          "44",
+          "45",
+          "46",
+          "47",
+          "48",
+          "49",
+          "50",
+          "51",
+          "52",
+          "53",
+          "54",
+          "55",
+          "56",
+          "57",
+          "58",
+          "59",
+          "60",
+          "61",
+          "62",
+          "63",
+          "64",
+          "65",
+          "66",
+          "67",
+          "68",
+          "69",
+          "70",
+          "71",
+          "72",
+          "73",
+          "74",
+          "75",
+          "76",
+          "77",
+          "78",
+          "79",
+          "80"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "82": {
+        "pillar": "12",
+        "title": "17-Video Rick's Clips Master Style Fingerprint & Consistency Matrix",
+        "output_dir": "analysis/pillar_12/job_82_17_video_rick_s_clips",
+        "dependencies": [
+          "01",
+          "02",
+          "03",
+          "04",
+          "05",
+          "06",
+          "07",
+          "08",
+          "09",
+          "10",
+          "11",
+          "12",
+          "13",
+          "14",
+          "15",
+          "16",
+          "17",
+          "18",
+          "19",
+          "20",
+          "21",
+          "22",
+          "23",
+          "24",
+          "25",
+          "26",
+          "27",
+          "28",
+          "29",
+          "30",
+          "31",
+          "32",
+          "33",
+          "34",
+          "35",
+          "36",
+          "37",
+          "38",
+          "39",
+          "40",
+          "41",
+          "42",
+          "43",
+          "44",
+          "45",
+          "46",
+          "47",
+          "48",
+          "49",
+          "50",
+          "51",
+          "52",
+          "53",
+          "54",
+          "55",
+          "56",
+          "57",
+          "58",
+          "59",
+          "60",
+          "61",
+          "62",
+          "63",
+          "64",
+          "65",
+          "66",
+          "67",
+          "68",
+          "69",
+          "70",
+          "71",
+          "72",
+          "73",
+          "74",
+          "75",
+          "76",
+          "77",
+          "78",
+          "79",
+          "80",
+          "81"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "83": {
+        "pillar": "12",
+        "title": "Unified Frame-Indexed Master Timeline Ledger (0000..N-1)",
+        "output_dir": "analysis/pillar_12/job_83_unified_frame_indexed_master_timeline",
+        "dependencies": [
+          "01",
+          "02",
+          "03",
+          "04",
+          "05",
+          "06",
+          "07",
+          "08",
+          "09",
+          "10",
+          "11",
+          "12",
+          "13",
+          "14",
+          "15",
+          "16",
+          "17",
+          "18",
+          "19",
+          "20",
+          "21",
+          "22",
+          "23",
+          "24",
+          "25",
+          "26",
+          "27",
+          "28",
+          "29",
+          "30",
+          "31",
+          "32",
+          "33",
+          "34",
+          "35",
+          "36",
+          "37",
+          "38",
+          "39",
+          "40",
+          "41",
+          "42",
+          "43",
+          "44",
+          "45",
+          "46",
+          "47",
+          "48",
+          "49",
+          "50",
+          "51",
+          "52",
+          "53",
+          "54",
+          "55",
+          "56",
+          "57",
+          "58",
+          "59",
+          "60",
+          "61",
+          "62",
+          "63",
+          "64",
+          "65",
+          "66",
+          "67",
+          "68",
+          "69",
+          "70",
+          "71",
+          "72",
+          "73",
+          "74",
+          "75",
+          "76",
+          "77",
+          "78",
+          "79",
+          "80",
+          "81",
+          "82"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      },
+      "84": {
+        "pillar": "12",
+        "title": "Engine-Agnostic Production Blueprint & Stage-2 Handoff Certification",
+        "output_dir": "analysis/pillar_12/job_84_engine_agnostic_production_blueprint_stage",
+        "dependencies": [
+          "01",
+          "02",
+          "03",
+          "04",
+          "05",
+          "06",
+          "07",
+          "08",
+          "09",
+          "10",
+          "11",
+          "12",
+          "13",
+          "14",
+          "15",
+          "16",
+          "17",
+          "18",
+          "19",
+          "20",
+          "21",
+          "22",
+          "23",
+          "24",
+          "25",
+          "26",
+          "27",
+          "28",
+          "29",
+          "30",
+          "31",
+          "32",
+          "33",
+          "34",
+          "35",
+          "36",
+          "37",
+          "38",
+          "39",
+          "40",
+          "41",
+          "42",
+          "43",
+          "44",
+          "45",
+          "46",
+          "47",
+          "48",
+          "49",
+          "50",
+          "51",
+          "52",
+          "53",
+          "54",
+          "55",
+          "56",
+          "57",
+          "58",
+          "59",
+          "60",
+          "61",
+          "62",
+          "63",
+          "64",
+          "65",
+          "66",
+          "67",
+          "68",
+          "69",
+          "70",
+          "71",
+          "72",
+          "73",
+          "74",
+          "75",
+          "76",
+          "77",
+          "78",
+          "79",
+          "80",
+          "81",
+          "82",
+          "83"
+        ],
+        "status": "PENDING",
+        "videos_audited": 0,
+        "merged_report_saved": false,
+        "commit_sha": null
+      }
+    }
+  },
+  "stage_2_translation_and_skills": {
+    "unlocked": false,
+    "skills_compiled": 0
+  },
+  "stage_3_kit_and_bakeoff": {
+    "unlocked": false,
+    "winner_engine": null
+  },
+  "stage_4_production": {
+    "unlocked": false
+  },
+  "pillars": {
+    "01": "Technical Intake & Structural Anchors",
+    "02": "World Architecture, Set Dressing & Micro-Detail",
+    "03": "Character Architecture, Proportions & Wardrobe",
+    "04": "3D Shading, Tonal Color, Outlines & Material Gloss",
+    "05": "Story-Driven Lighting, Color Moods & Atmospheric Volume",
+    "06": "Camera Choreography, Framing & Spatial Geography",
+    "07": "Animation Mechanics, Physics, Impacts & VFX",
+    "08": "Character Acting, Expression & Behavioral Realism",
+    "09": "Script Rhetoric, Visual Storytelling & Payoff Retention",
+    "10": "Composition, Transitions, UI, Captions & Post-Compositing",
+    "11": "Voice, Foley, Sound Design & Dynamic Music Mix",
+    "12": "Cross-Modal Sync, QA Reconciliation & Production Blueprint"
+  },
+  "video_sources": {
+    "video_01": {
+      "title": "How a Mirror Rigged a Horse Race",
+      "slug": "how-a-mirror-rigged-a-horse-race",
+      "source_mp4": "how-a-mirror-rigged-a-horse-race-1920-ytshorts.savetube.me.mp4",
+      "user_frame_zip": "how-a-mirror-rigged-a-horse-race_all_frames_1080p.zip",
+      "frame_source_policy": "user_zip_jpeg_1080p (+ mp4 decode for frames missing from zip)"
+    },
+    "video_02": {
+      "title": "Why Samurai Feared the Flying Thunder",
+      "slug": "why-samurai-feared-the-flying-thunder",
+      "source_mp4": "why-samurai-feared-the-flying-thunder-1920-ytshorts.savetube.me.mp4",
+      "user_frame_zip": "why-samurai-feared-the-flying-thunder_all_frames_1080p.zip",
+      "frame_source_policy": "user_zip_jpeg_1080p (+ mp4 decode for frames missing from zip)"
+    },
+    "video_03": {
+      "title": "Why Perfect Railroads Don't Work",
+      "slug": "why-perfect-railroads-don-t-work",
+      "source_mp4": "why-perfect-railroads-don-t-work-1920-ytshorts.savetube.me.mp4",
+      "user_frame_zip": "why-perfect-railroads-don-t-work_all_frames_1080p.zip",
+      "frame_source_policy": "user_zip_jpeg_1080p (+ mp4 decode for frames missing from zip)"
+    },
+    "video_04": {
+      "title": "Why Cashiers Keep Winning the Lottery",
+      "slug": "why-cashiers-keep-winning-the-lottery",
+      "source_mp4": "why-cashiers-keep-winning-the-lottery-1920-ytshorts.savetube.me.mp4",
+      "user_frame_zip": "why-cashiers-keep-winning-the-lottery_all_frames_1080p.zip",
+      "frame_source_policy": "user_zip_jpeg_1080p (+ mp4 decode for frames missing from zip)"
+    },
+    "video_05": {
+      "title": "What the Grave Bell Really Meant",
+      "slug": "what-the-grave-bell-really-meant",
+      "source_mp4": "what-the-grave-bell-really-meant-1920-ytshorts.savetube.me.mp4",
+      "user_frame_zip": "what-the-grave-bell-really-meant_all_frames_1080p.zip",
+      "frame_source_policy": "user_zip_jpeg_1080p (+ mp4 decode for frames missing from zip)"
+    },
+    "video_06": {
+      "title": "The Town Built Around a Button",
+      "slug": "the-town-built-around-a-button",
+      "source_mp4": "the-town-built-around-a-button-1920-ytshorts.savetube.me.mp4",
+      "user_frame_zip": "the-town-built-around-a-button_all_frames_1080p.zip",
+      "frame_source_policy": "user_zip_jpeg_1080p (+ mp4 decode for frames missing from zip)"
+    },
+    "video_07": {
+      "title": "The Pink Prison Cell Experiment",
+      "slug": "the-pink-prison-cell-experiment",
+      "source_mp4": "the-pink-prison-cell-experiment-1920-ytshorts.savetube.me.mp4",
+      "user_frame_zip": "the-pink-prison-cell-experiment_all_frames_1080p.zip",
+      "frame_source_policy": "user_zip_jpeg_1080p (+ mp4 decode for frames missing from zip)"
+    },
+    "video_08": {
+      "title": "The Instinct That Makes You Crash",
+      "slug": "the-instinct-that-makes-you-crash",
+      "source_mp4": "the-instinct-that-makes-you-crash-1920-ytshorts.savetube.me.mp4",
+      "user_frame_zip": "the-instinct-that-makes-you-crash_all_frames_1080p.zip",
+      "frame_source_policy": "user_zip_jpeg_1080p (+ mp4 decode for frames missing from zip)"
+    },
+    "video_09": {
+      "title": "How Mine Salting Worked",
+      "slug": "how-mine-salting-worked",
+      "source_mp4": "how-mine-salting-worked-1920-ytshorts.savetube.me.mp4",
+      "user_frame_zip": "how-mine-salting-worked_all_frames_1080p.zip",
+      "frame_source_policy": "user_zip_jpeg_1080p (+ mp4 decode for frames missing from zip)"
+    },
+    "video_10": {
+      "title": "Why the Second Draw Always Wins",
+      "slug": "why-the-second-draw-always-wins",
+      "source_mp4": "why-the-second-draw-always-wins-1920-ytshorts.savetube.me.mp4",
+      "user_frame_zip": null,
+      "frame_source_policy": "mp4_decode_png"
+    },
+    "video_11": {
+      "title": "Why Sailors Carried Storm Oil",
+      "slug": "why-sailors-carried-storm-oil",
+      "source_mp4": "why-sailors-carried-storm-oil-1920-ytshorts.savetube.me.mp4",
+      "user_frame_zip": "why-sailors-carried-storm-oil_all_frames_1080p.zip",
+      "frame_source_policy": "user_zip_jpeg_1080p (+ mp4 decode for frames missing from zip)"
+    },
+    "video_12": {
+      "title": "Why Drivers Started Filming the Road",
+      "slug": "why-drivers-started-filming-the-road",
+      "source_mp4": "why-drivers-started-filming-the-road-1920-ytshorts.savetube.me.mp4",
+      "user_frame_zip": "why-drivers-started-filming-the-road_all_frames_1080p.zip",
+      "frame_source_policy": "user_zip_jpeg_1080p (+ mp4 decode for frames missing from zip)"
+    },
+    "video_13": {
+      "title": "Why Astronauts Can't Flush in Space",
+      "slug": "why-astronauts-can-t-flush-in-space",
+      "source_mp4": "why-astronauts-can-t-flush-in-space-1920-ytshorts.savetube.me.mp4",
+      "user_frame_zip": "why-astronauts-can-t-flush-in-space_all_frames_1080p_1.zip",
+      "frame_source_policy": "user_zip_jpeg_1080p (+ mp4 decode for frames missing from zip)"
+    },
+    "video_14": {
+      "title": "This Shape Saved Roller Coasters",
+      "slug": "this-shape-saved-roller-coasters",
+      "source_mp4": "this-shape-saved-roller-coasters-1920-ytshorts.savetube.me.mp4",
+      "user_frame_zip": "this-shape-saved-roller-coasters_all_frames_1080p_part2.zip",
+      "frame_source_policy": "user_zip_jpeg_1080p (+ mp4 decode for frames missing from zip)"
+    },
+    "video_15": {
+      "title": "The Prisoner Who Tunneled Into a Bank",
+      "slug": "the-prisoner-who-tunneled-into-a-bank",
+      "source_mp4": "the-prisoner-who-tunneled-into-a-bank-1920-ytshorts.savetube.me.mp4",
+      "user_frame_zip": "the-prisoner-who-tunneled-into-a-bank_all_frames_1080p.zip",
+      "frame_source_policy": "user_zip_jpeg_1080p (+ mp4 decode for frames missing from zip)"
+    },
+    "video_16": {
+      "title": "The Job Nobody Wants in Japan",
+      "slug": "the-job-nobody-wants-in-japan",
+      "source_mp4": "the-job-nobody-wants-in-japan-1920-ytshorts.savetube.me.mp4",
+      "user_frame_zip": "the-job-nobody-wants-in-japan_all_frames_1080p.zip",
+      "frame_source_policy": "user_zip_jpeg_1080p (+ mp4 decode for frames missing from zip)"
+    },
+    "video_17": {
+      "title": "How One Cart Stopped an Entire Army",
+      "slug": "how-one-cart-stopped-an-entire-army",
+      "source_mp4": "how-one-cart-stopped-an-entire-army-1920-ytshorts.savetube.me.mp4",
+      "user_frame_zip": null,
+      "frame_source_policy": "mp4_decode_png"
+    }
+  },
+  "ingestion": {
+    "video_01": {
+      "title": "How a Mirror Rigged a Horse Race",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "frame_rate_mode": "CFR",
+      "total_frames": 1922,
+      "frame_index_range": "0000..1921",
+      "duration_sec": 64.134,
+      "codec": "av1",
+      "audio_sr_source": 44100,
+      "contact_sheets": 77,
+      "cut_candidates": 47,
+      "transcript_words": 244,
+      "dropped_frames": 0,
+      "frame_sources": [
+        "user_zip_jpeg_1080p[0-1921]"
+      ],
+      "status": "VERIFIED"
+    },
+    "video_02": {
+      "title": "Why Samurai Feared the Flying Thunder",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "frame_rate_mode": "CFR",
+      "total_frames": 1772,
+      "frame_index_range": "0000..1771",
+      "duration_sec": 59.118,
+      "codec": "h264",
+      "audio_sr_source": 44100,
+      "contact_sheets": 71,
+      "cut_candidates": 29,
+      "transcript_words": 213,
+      "dropped_frames": 0,
+      "frame_sources": [
+        "user_zip_jpeg_1080p[0-1771]"
+      ],
+      "status": "VERIFIED"
+    },
+    "video_03": {
+      "title": "Why Perfect Railroads Don't Work",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "frame_rate_mode": "CFR",
+      "total_frames": 1955,
+      "frame_index_range": "0000..1954",
+      "duration_sec": 65.225,
+      "codec": "av1",
+      "audio_sr_source": 44100,
+      "contact_sheets": 79,
+      "cut_candidates": 57,
+      "transcript_words": 218,
+      "dropped_frames": 0,
+      "frame_sources": [
+        "user_zip_jpeg_1080p[0-1954]"
+      ],
+      "status": "VERIFIED"
+    },
+    "video_04": {
+      "title": "Why Cashiers Keep Winning the Lottery",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "frame_rate_mode": "CFR",
+      "total_frames": 1732,
+      "frame_index_range": "0000..1731",
+      "duration_sec": 57.794,
+      "codec": "h264",
+      "audio_sr_source": 44100,
+      "contact_sheets": 70,
+      "cut_candidates": 39,
+      "transcript_words": 199,
+      "dropped_frames": 0,
+      "frame_sources": [
+        "user_zip_jpeg_1080p[0-1731]"
+      ],
+      "status": "VERIFIED"
+    },
+    "video_05": {
+      "title": "What the Grave Bell Really Meant",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "frame_rate_mode": "CFR",
+      "total_frames": 1785,
+      "frame_index_range": "0000..1784",
+      "duration_sec": 59.559,
+      "codec": "h264",
+      "audio_sr_source": 44100,
+      "contact_sheets": 72,
+      "cut_candidates": 32,
+      "transcript_words": 220,
+      "dropped_frames": 0,
+      "frame_sources": [
+        "user_zip_jpeg_1080p[0-1784]"
+      ],
+      "status": "VERIFIED"
+    },
+    "video_06": {
+      "title": "The Town Built Around a Button",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "frame_rate_mode": "CFR",
+      "total_frames": 1965,
+      "frame_index_range": "0000..1964",
+      "duration_sec": 65.573,
+      "codec": "av1",
+      "audio_sr_source": 44100,
+      "contact_sheets": 79,
+      "cut_candidates": 46,
+      "transcript_words": 245,
+      "dropped_frames": 0,
+      "frame_sources": [
+        "user_zip_jpeg_1080p[0-1964]"
+      ],
+      "status": "VERIFIED"
+    },
+    "video_07": {
+      "title": "The Pink Prison Cell Experiment",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "frame_rate_mode": "CFR",
+      "total_frames": 1957,
+      "frame_index_range": "0000..1956",
+      "duration_sec": 65.295,
+      "codec": "av1",
+      "audio_sr_source": 44100,
+      "contact_sheets": 79,
+      "cut_candidates": 49,
+      "transcript_words": 237,
+      "dropped_frames": 0,
+      "frame_sources": [
+        "user_zip_jpeg_1080p[0-1956]"
+      ],
+      "status": "VERIFIED"
+    },
+    "video_08": {
+      "title": "The Instinct That Makes You Crash",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "frame_rate_mode": "CFR",
+      "total_frames": 1783,
+      "frame_index_range": "0000..1782",
+      "duration_sec": 59.49,
+      "codec": "h264",
+      "audio_sr_source": 44100,
+      "contact_sheets": 72,
+      "cut_candidates": 46,
+      "transcript_words": 217,
+      "dropped_frames": 0,
+      "frame_sources": [
+        "user_zip_jpeg_1080p[0-1782]"
+      ],
+      "status": "VERIFIED"
+    },
+    "video_09": {
+      "title": "How Mine Salting Worked",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "frame_rate_mode": "CFR",
+      "total_frames": 1832,
+      "frame_index_range": "0000..1831",
+      "duration_sec": 61.115,
+      "codec": "av1",
+      "audio_sr_source": 44100,
+      "contact_sheets": 74,
+      "cut_candidates": 42,
+      "transcript_words": 231,
+      "dropped_frames": 0,
+      "frame_sources": [
+        "user_zip_jpeg_1080p[0-1831]"
+      ],
+      "status": "VERIFIED"
+    },
+    "video_10": {
+      "title": "Why the Second Draw Always Wins",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "frame_rate_mode": "CFR",
+      "total_frames": 1682,
+      "frame_index_range": "0000..1681",
+      "duration_sec": 56.123,
+      "codec": "h264",
+      "audio_sr_source": 44100,
+      "contact_sheets": 68,
+      "cut_candidates": 37,
+      "transcript_words": 219,
+      "dropped_frames": 0,
+      "frame_sources": [
+        "mp4_decode[0-1681]"
+      ],
+      "status": "VERIFIED"
+    },
+    "video_11": {
+      "title": "Why Sailors Carried Storm Oil",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "frame_rate_mode": "CFR",
+      "total_frames": 1937,
+      "frame_index_range": "0000..1936",
+      "duration_sec": 64.621,
+      "codec": "av1",
+      "audio_sr_source": 44100,
+      "contact_sheets": 78,
+      "cut_candidates": 45,
+      "transcript_words": 247,
+      "dropped_frames": 0,
+      "frame_sources": [
+        "user_zip_jpeg_1080p[0-1936]"
+      ],
+      "status": "VERIFIED"
+    },
+    "video_12": {
+      "title": "Why Drivers Started Filming the Road",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "frame_rate_mode": "CFR",
+      "total_frames": 1867,
+      "frame_index_range": "0000..1866",
+      "duration_sec": 62.299,
+      "codec": "av1",
+      "audio_sr_source": 44100,
+      "contact_sheets": 75,
+      "cut_candidates": 30,
+      "transcript_words": 238,
+      "dropped_frames": 0,
+      "frame_sources": [
+        "user_zip_jpeg_1080p[0-1866]"
+      ],
+      "status": "VERIFIED"
+    },
+    "video_13": {
+      "title": "Why Astronauts Can't Flush in Space",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "frame_rate_mode": "CFR",
+      "total_frames": 1836,
+      "frame_index_range": "0000..1835",
+      "duration_sec": 61.254,
+      "codec": "av1",
+      "audio_sr_source": 44100,
+      "contact_sheets": 74,
+      "cut_candidates": 39,
+      "transcript_words": 204,
+      "dropped_frames": 0,
+      "frame_sources": [
+        "user_zip_jpeg_1080p[0-1835]"
+      ],
+      "status": "VERIFIED"
+    },
+    "video_14": {
+      "title": "This Shape Saved Roller Coasters",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "frame_rate_mode": "CFR",
+      "total_frames": 1895,
+      "frame_index_range": "0000..1894",
+      "duration_sec": 63.205,
+      "codec": "av1",
+      "audio_sr_source": 44100,
+      "contact_sheets": 76,
+      "cut_candidates": 33,
+      "transcript_words": 236,
+      "dropped_frames": 0,
+      "frame_sources": [
+        "user_zip_jpeg_1080p[948-1894]",
+        "mp4_decode[0-947]"
+      ],
+      "status": "VERIFIED"
+    },
+    "video_15": {
+      "title": "The Prisoner Who Tunneled Into a Bank",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "frame_rate_mode": "CFR",
+      "total_frames": 1659,
+      "frame_index_range": "0000..1658",
+      "duration_sec": 55.356,
+      "codec": "h264",
+      "audio_sr_source": 44100,
+      "contact_sheets": 67,
+      "cut_candidates": 36,
+      "transcript_words": 217,
+      "dropped_frames": 0,
+      "frame_sources": [
+        "user_zip_jpeg_1080p[0-1658]"
+      ],
+      "status": "VERIFIED"
+    },
+    "video_16": {
+      "title": "The Job Nobody Wants in Japan",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "frame_rate_mode": "CFR",
+      "total_frames": 1815,
+      "frame_index_range": "0000..1814",
+      "duration_sec": 60.558,
+      "codec": "av1",
+      "audio_sr_source": 44100,
+      "contact_sheets": 73,
+      "cut_candidates": 35,
+      "transcript_words": 225,
+      "dropped_frames": 0,
+      "frame_sources": [
+        "user_zip_jpeg_1080p[0-1814]"
+      ],
+      "status": "VERIFIED"
+    },
+    "video_17": {
+      "title": "How One Cart Stopped an Entire Army",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "frame_rate_mode": "CFR",
+      "total_frames": 2005,
+      "frame_index_range": "0000..2004",
+      "duration_sec": 66.897,
+      "codec": "av1",
+      "audio_sr_source": 44100,
+      "contact_sheets": 81,
+      "cut_candidates": 36,
+      "transcript_words": 235,
+      "dropped_frames": 0,
+      "frame_sources": [
+        "mp4_decode[0-2004]"
+      ],
+      "status": "VERIFIED"
+    }
+  }
+}
